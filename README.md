@@ -1,6 +1,6 @@
 # 🚀 Raphael Silva Tiburcio
 
-Olá! Sou um desenvolvedor com foco em criar soluções práticas, tanto para o ambiente corporativo quanto para projetos pessoais.
+Olá! Sou um Analista com algum conhecimento em desenvolvimento,  com foco em criar soluções práticas, tanto para o ambiente corporativo quanto para projetos pessoais.
 
 Minha jornada na programação começou com um propósito bem pessoal: ao procurar um aplicativo para ler histórias para a minha filha e não encontrar, decidi que iria criá-lo eu mesmo. Essa experiência foi o pontapé inicial para explorar o mundo do desenvolvimento. Atualmente, meu trabalho combina a solidez de sistemas legados com a criatividade das novas tecnologias web e mobile.
 
