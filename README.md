@@ -8,7 +8,7 @@ Minha jornada na programação começou com um propósito bem pessoal: ao procur
 
 ## 💻 Tech Stack & Habilidades
 
-- **Back-end & Sistemas Corporativos:** Especialidade em **ADVPL** e ecossistema **Protheus/TOTVS**, criando customizações complexas para diferentes módulos de negócio. Familiaridade com **xBase** e **Java** para aplicações desktop.
+- **Back-end & Sistemas Corporativos:** Especialidade em **ADVPL** e ecossistema **Protheus/TOTVS**, criando customizações simples para diferentes módulos de negócio. 
 - **Front-end & Mobile:** Desenvolvimento com **HTML, CSS e JavaScript** (cronômetros, sistemas financeiros). No mobile, experiência em Android com **Java** e **React Native**.
 - **Em Andamento:** Projeto "DevFinances" para aprimorar habilidades em desenvolvimento web moderno.
 
